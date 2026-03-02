@@ -1,0 +1,25 @@
+[project]
+name = "synix-viewer"
+version = "0.1.0"
+description = "Web viewer for Synix build output"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Mark Lubin" }]
+dependencies = [
+    "flask>=3.0",
+    "click>=8.0",
+]
+
+[project.scripts]
+synix-viewer = "synix_viewer.cli:cli"
+
+[build-system]
+requires = ["uv_build>=0.7.19,<0.8.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
